@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "auth2",
-    "slug": "auth2",
+    "name": "auth",
+    "slug": "auth",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,6 +24,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to your photos to upload profile images."
+        }
+      ]
+    ]
   }
 }
